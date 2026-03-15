@@ -1,0 +1,31 @@
+name: vier_tore_gym
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.3
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/data/
+    - assets/fonts/Arial/
+  fonts:
+    - family: Arial
+      fonts:
+        - asset: assets/fonts/Arial/arial.ttf
+        - asset: assets/fonts/Arial/Arial Bold.ttf
+          weight: 700
